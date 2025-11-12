@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "srFFh0RO8k7HGbR4m8nS8SC4u4QhZMo3P8nXFYB+R+hFbc2Cpu+y+qK0/vh9J/z+EKT6Gqi1BJAlbbo8e1I2yw==",
+  "success": true,
+  "projectFilePath": "/home/izaya/Desktop/CKY/ForLoop/ForLoop.csproj",
+  "expectedPackageFiles": [
+    "/home/izaya/.nuget/packages/csvhelper/33.1.0/csvhelper.33.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

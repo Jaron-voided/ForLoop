@@ -1,0 +1,17 @@
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/ForLoop.csproj.AssemblyReference.cache
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/ForLoop.GeneratedMSBuildEditorConfig.editorconfig
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/ForLoop.AssemblyInfoInputs.cache
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/ForLoop.AssemblyInfo.cs
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/ForLoop.csproj.CoreCompileInputs.cache
+/home/izaya/Desktop/CKY/ForLoop/bin/Debug/net8.0/ForLoop
+/home/izaya/Desktop/CKY/ForLoop/bin/Debug/net8.0/ForLoop.deps.json
+/home/izaya/Desktop/CKY/ForLoop/bin/Debug/net8.0/ForLoop.runtimeconfig.json
+/home/izaya/Desktop/CKY/ForLoop/bin/Debug/net8.0/ForLoop.dll
+/home/izaya/Desktop/CKY/ForLoop/bin/Debug/net8.0/ForLoop.pdb
+/home/izaya/Desktop/CKY/ForLoop/bin/Debug/net8.0/CsvHelper.dll
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/ForLoop.csproj.CopyComplete
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/ForLoop.dll
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/refint/ForLoop.dll
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/ForLoop.pdb
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/ForLoop.genruntimeconfig.cache
+/home/izaya/Desktop/CKY/ForLoop/obj/Debug/net8.0/ref/ForLoop.dll
